@@ -22,3 +22,18 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Figma utility files
+download_figma_images.js
+fetch_figma.js
+fetch_figma_file.js
+fetch_mansur.js
+check_figma.js
+check_figma.py
+parse_mansur.js
+print_layer_tree.js
+figma_*.json
+figma_target_node.json
+layer_tree.txt
+mansur_frame.json
+node_modules/
+dist/
